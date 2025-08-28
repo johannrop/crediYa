@@ -1,23 +1,33 @@
-##Spring Configuration
 server:
   port: 8080
 spring:
   r2dbc:
-    url: r2dbc:postgresql://localhost:5432/pragma
-    username: johann
+    url: "r2dbc:postgresql://localhost:5432/pragma"
+    username: "johann"
     password: 123456
     flyway:
       enabled: true
-      url: jdbc:postgresql://localhost:5432/pragma
-      user: johann
+      url: "jdbc:postgresql://localhost:5432/pragma"
+      user: "johann"
       password: 123456
   application:
-    name: crediYa
+    name: "crediYa"
   devtools:
     add-properties: false
   h2:
     console:
       enabled: true
-      path: /h2
+      path: "/h2"
   profiles:
-    include:
+    include: null
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,prometheus"
+  endpoint:
+    health:
+      probes:
+        enabled: true
+cors:
+  allowed-origins: "http://localhost:4200,http://localhost:8080"
