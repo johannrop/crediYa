@@ -15,20 +15,7 @@ public class UseCaseUserUseCase {
         userRepository.saveUser(user);
     }
 
-    public List<User> getAllUsers(){
-        return userRepository.getAllUsers();
-    }
-
-    public User getUserByNumber(Long idNumber){
-        return userRepository.getByIdNumber(idNumber);
-    }
-
-
-    public User editUser(User user) {
-        return userRepository.editUser(user);
-    }
-
-    public void deleteUser(Long idNumber) {
-        userRepository.deleteUser(idNumber);
+    public void deleteUser(String email) {
+        userRepository.getByEmail(email);
     }
 }

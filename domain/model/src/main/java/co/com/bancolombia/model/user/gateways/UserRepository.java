@@ -7,8 +7,5 @@ import java.util.List;
 
 public interface UserRepository {
     void saveUser(User user);
-    List<User> getAllUsers();
-    User getByIdNumber (Long idNumber);
-    User editUser (User user);
-    void deleteUser (long Number);
+    User getByEmail(String email);
 }

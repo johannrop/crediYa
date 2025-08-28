@@ -2,6 +2,15 @@
 server:
   port: 8080
 spring:
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/pragma
+    username: johann
+    password: 123456
+    flyway:
+      enabled: true
+      url: jdbc:postgresql://localhost:5432/pragma
+      user: johann
+      password: 123456
   application:
     name: crediYa
   devtools:
