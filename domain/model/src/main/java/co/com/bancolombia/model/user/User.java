@@ -15,7 +15,6 @@ public class User {
     private String email;
     private String documentoIdentidad;
     private String telefono;
-    private String password;
     private Integer idRol;
     private BigDecimal salarioBase;
 }

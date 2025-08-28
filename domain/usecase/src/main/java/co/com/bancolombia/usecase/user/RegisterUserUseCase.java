@@ -25,7 +25,6 @@ public class RegisterUserUseCase {
                     .email(request.getEmail())
                     .documentoIdentidad(request.getDocumentoIdentidad())
                     .telefono(request.getTelefono())
-                    .password(request.getPassword()) // En producción: hashear
                     .idRol(request.getIdRol())
                     .salarioBase(request.getSalarioBase())
                     .build();
