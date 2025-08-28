@@ -12,10 +12,10 @@ public class UseCaseUserUseCase {
     private final UserRepository userRepository;
 
     public void saveUser(User user){
-        userRepository.saveUser(user);
+        userRepository.save(user);
     }
 
     public void deleteUser(String email) {
-        userRepository.getByEmail(email);
+        userRepository.findByEmail(email);
     }
 }

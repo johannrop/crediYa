@@ -1,8 +1,7 @@
 package co.com.bancolombia.model.user;
 import lombok.*;
 
-import java.math.BigInteger;
-//import lombok.NoArgsConstructor;
+import java.math.BigDecimal;
 
 @Getter
 @Setter
@@ -10,12 +9,13 @@ import java.math.BigInteger;
 @AllArgsConstructor
 @Builder(toBuilder = true)
 public class User {
-    private Long id_usuario;
-    private String name;
-    private String lastname;
+    private Long idUsuario;
+    private String nombre;
+    private String apellido;
     private String email;
-    private String documento;
+    private String documentoIdentidad;
     private String telefono;
-    private Long id_rol;
-    private BigInteger salario_base;
+    private String password;
+    private Integer idRol;
+    private BigDecimal salarioBase;
 }
