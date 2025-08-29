@@ -7,4 +7,5 @@ public interface UserRepository {
     Mono<User> save(User user);
     Mono<User> findByEmail(String email);
     Mono<User> findById(Long id);
+    Mono<User> findByDocumentoIdentidad(String documentoIdentidad);
 }

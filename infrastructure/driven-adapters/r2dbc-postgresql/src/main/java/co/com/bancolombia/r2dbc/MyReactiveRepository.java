@@ -10,4 +10,7 @@ public interface MyReactiveRepository extends ReactiveCrudRepository<UsuarioEnti
     
     @Query("SELECT * FROM usuario WHERE email = :email")
     Mono<UsuarioEntity> findByEmail(String email);
+    
+    @Query("SELECT * FROM usuario WHERE documento_identidad = :documentoIdentidad")
+    Mono<UsuarioEntity> findByDocumentoIdentidad(String documentoIdentidad);
 }
